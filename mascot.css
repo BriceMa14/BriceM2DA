@@ -1,0 +1,503 @@
+.site-mascot {
+  --mascot-x: 88px;
+  --mascot-y: 180px;
+  --mascot-tilt: 0deg;
+  --mascot-scale: 1;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 132px;
+  height: 160px;
+  transform: translate3d(calc(var(--mascot-x) - 66px), calc(var(--mascot-y) - 116px), 0);
+  z-index: 18;
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.mascot-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.mascot-stage::before {
+  content: "";
+  position: absolute;
+  bottom: 18px;
+  left: 4px;
+  right: 4px;
+  height: 8px;
+  background: linear-gradient(90deg, rgba(255, 94, 0, 0.15), rgba(26, 26, 26, 0.1));
+  border-radius: 999px;
+  filter: blur(1px);
+}
+
+.mascot-bubble {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  padding: 6px 10px;
+  border: 1px solid var(--bg-card);
+  border-radius: 999px;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transform: translate(-50%, -8px);
+  opacity: 0;
+  box-shadow: 0 10px 24px rgba(26, 26, 26, 0.08);
+  transition: opacity var(--transition-base), transform var(--transition-base), background-color var(--transition-base), color var(--transition-base), border-color var(--transition-base);
+}
+
+.site-mascot[data-bubble="true"] .mascot-bubble {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+.mascot-shadow {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  width: 54px;
+  height: 14px;
+  border-radius: 999px;
+  background-color: rgba(26, 26, 26, 0.14);
+  filter: blur(4px);
+  transform: translateX(-50%);
+}
+
+.mascot-accent {
+  position: absolute;
+  left: 50%;
+  bottom: 34px;
+  width: 62px;
+  height: 62px;
+  border: 1px solid rgba(255, 94, 0, 0.32);
+  border-radius: 18px;
+  transform: translateX(-50%) rotate(18deg);
+}
+
+.mascot-figure {
+  position: absolute;
+  left: 50%;
+  bottom: 26px;
+  width: 78px;
+  height: 98px;
+  transform: translateX(-50%) rotate(var(--mascot-tilt)) scale(var(--mascot-scale));
+  transform-origin: center bottom;
+}
+
+.mascot-head {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 34px;
+  height: 32px;
+  border: 2px solid var(--color-primary);
+  border-radius: 50% 50% 44% 44%;
+  background-color: var(--bg-page);
+  transform: translateX(-50%);
+}
+
+.mascot-head::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  width: 42px;
+  height: 16px;
+  background-color: var(--color-primary);
+  border-radius: 16px 16px 10px 10px;
+  transform: translateX(-50%);
+}
+
+.mascot-head::after {
+  content: "";
+  position: absolute;
+  top: -4px;
+  left: 50%;
+  width: 18px;
+  height: 10px;
+  background-color: var(--bg-page);
+  border-radius: 0 0 10px 10px;
+  transform: translateX(-50%);
+}
+
+.mascot-eye {
+  position: absolute;
+  top: 11px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+}
+
+.mascot-eye-left {
+  left: 8px;
+}
+
+.mascot-eye-right {
+  right: 8px;
+}
+
+.mascot-body {
+  position: absolute;
+  top: 30px;
+  left: 50%;
+  width: 44px;
+  height: 42px;
+  border-radius: 18px 18px 14px 14px;
+  background: linear-gradient(180deg, var(--color-primary), rgba(22, 22, 22, 1));
+  transform: translateX(-50%);
+}
+
+.mascot-scarf {
+  position: absolute;
+  top: 40px;
+  left: 50%;
+  width: 24px;
+  height: 10px;
+  border-radius: 999px;
+  background-color: var(--color-accent);
+  transform: translateX(-50%) rotate(-10deg);
+}
+
+.mascot-bag {
+  position: absolute;
+  top: 37px;
+  right: 9px;
+  width: 16px;
+  height: 16px;
+  border: 2px solid var(--color-primary);
+  border-radius: 5px;
+  background-color: var(--bg-card);
+}
+
+.mascot-arm,
+.mascot-leg {
+  position: absolute;
+  width: 6px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--color-primary), rgba(22, 22, 22, 1));
+  transform-origin: top center;
+}
+
+.mascot-arm {
+  top: 40px;
+  height: 26px;
+}
+
+.mascot-arm-left {
+  left: 12px;
+  transform: rotate(30deg);
+}
+
+.mascot-arm-right {
+  right: 12px;
+  transform: rotate(-30deg);
+  z-index: 2;
+}
+
+.mascot-bat {
+  position: absolute;
+  width: 56px;
+  height: 10px;
+  background: linear-gradient(90deg, #6b4f33 0%, #d7b37f 100%);
+  border-radius: 999px;
+  right: -10px;
+  top: 40px;
+  transform: rotate(18deg);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12);
+  z-index: 1;
+}
+
+.mascot-bat::before {
+  content: "";
+  position: absolute;
+  left: -6px;
+  top: -6px;
+  width: 14px;
+  height: 22px;
+  background: #2d1f15;
+  border-radius: 6px;
+}
+
+.mascot-leg {
+  top: 64px;
+  height: 30px;
+}
+
+.mascot-leg-left {
+  left: 22px;
+  transform: rotate(10deg);
+}
+
+.mascot-leg-right {
+  right: 22px;
+  transform: rotate(-10deg);
+}
+
+.mascot-leg-left::after,
+.mascot-leg-right::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  width: 12px;
+  height: 6px;
+  border-radius: 999px;
+  background-color: var(--color-accent);
+  transform: translateX(-50%);
+}
+
+.site-mascot[data-state="idle"] .mascot-figure {
+  animation: mascot-float 3.8s ease-in-out infinite;
+}
+
+.site-mascot[data-state="scroll-y"] .mascot-figure {
+  animation: mascot-stride 0.62s linear infinite;
+}
+
+.site-mascot[data-state="scroll-y"] .mascot-leg-left,
+.site-mascot[data-state="scroll-x"] .mascot-leg-left {
+  animation: mascot-leg-left 0.44s ease-in-out infinite;
+}
+
+.site-mascot[data-state="scroll-y"] .mascot-leg-right,
+.site-mascot[data-state="scroll-x"] .mascot-leg-right {
+  animation: mascot-leg-right 0.44s ease-in-out infinite;
+}
+
+.site-mascot[data-state="scroll-x"] .mascot-figure {
+  animation: mascot-glide 0.72s ease-in-out infinite;
+}
+
+.site-mascot[data-state="scroll-x"] .mascot-arm-right {
+  animation: mascot-point 0.72s ease-in-out infinite;
+}
+
+.site-mascot[data-state="menu"] .mascot-figure {
+  animation: mascot-wave-body 0.88s ease-in-out infinite;
+}
+
+.site-mascot[data-state="menu"] .mascot-arm-right {
+  animation: mascot-wave-arm 0.62s ease-in-out infinite;
+}
+
+.site-mascot[data-state="click"] .mascot-figure,
+.site-mascot[data-state="button"] .mascot-figure {
+  animation: mascot-jump 0.5s ease-out;
+}
+
+.site-mascot[data-state="button"] .mascot-bubble {
+  background-color: var(--color-accent);
+  color: var(--bg-page);
+  border-color: var(--color-accent);
+}
+
+.mascot-info-overlay {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: var(--spacing-lg);
+  background: rgba(7, 9, 11, 0.86);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 220ms ease;
+  z-index: calc(var(--z-mascot) + 20);
+}
+
+.mascot-info-overlay.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.mascot-info-panel {
+  position: relative;
+  width: min(92vw, 520px);
+  border-radius: calc(var(--radius-card) * 1.25);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.98), var(--bg-page));
+  box-shadow: 0 40px 80px rgba(4, 7, 11, 0.28);
+  padding: var(--spacing-lg);
+  color: var(--text-primary);
+}
+
+.mascot-info-close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--bg-card);
+  border-radius: 999px;
+  background: var(--bg-page);
+  color: var(--text-primary);
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.mascot-info-content {
+  display: grid;
+  gap: var(--spacing-md);
+}
+
+.mascot-info-content h2 {
+  margin: 0;
+  font-size: var(--font-size-h2);
+}
+
+.mascot-info-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.mascot-info-list li {
+  padding-left: 0.15rem;
+}
+
+.mascot-info-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  padding: var(--spacing-sm) var(--spacing-lg);
+  background-color: var(--color-primary);
+  color: var(--bg-page);
+  text-decoration: none;
+  border-radius: var(--radius-card);
+}
+
+.mascot-info-link:hover {
+  background-color: var(--color-accent);
+}
+
+@keyframes mascot-float {
+  0%,
+  100% {
+    transform: translateX(-50%) translateY(0) rotate(var(--mascot-tilt)) scale(var(--mascot-scale));
+  }
+
+  50% {
+    transform: translateX(-50%) translateY(-6px) rotate(calc(var(--mascot-tilt) + 2deg)) scale(var(--mascot-scale));
+  }
+}
+
+@keyframes mascot-stride {
+  0%,
+  100% {
+    transform: translateX(-50%) translateY(0) rotate(calc(var(--mascot-tilt) - 2deg)) scale(var(--mascot-scale));
+  }
+
+  50% {
+    transform: translateX(-50%) translateY(-4px) rotate(calc(var(--mascot-tilt) + 3deg)) scale(var(--mascot-scale));
+  }
+}
+
+@keyframes mascot-glide {
+  0%,
+  100% {
+    transform: translateX(-50%) translateY(0) rotate(calc(var(--mascot-tilt) - 4deg)) scale(var(--mascot-scale));
+  }
+
+  50% {
+    transform: translateX(-50%) translateY(-8px) rotate(calc(var(--mascot-tilt) + 6deg)) scale(var(--mascot-scale));
+  }
+}
+
+@keyframes mascot-wave-body {
+  0%,
+  100% {
+    transform: translateX(-50%) translateY(0) rotate(calc(var(--mascot-tilt) - 2deg)) scale(var(--mascot-scale));
+  }
+
+  50% {
+    transform: translateX(-50%) translateY(-4px) rotate(calc(var(--mascot-tilt) + 6deg)) scale(var(--mascot-scale));
+  }
+}
+
+@keyframes mascot-wave-arm {
+  0%,
+  100% {
+    transform: rotate(-24deg);
+  }
+
+  50% {
+    transform: rotate(-78deg);
+  }
+}
+
+@keyframes mascot-point {
+  0%,
+  100% {
+    transform: rotate(-20deg);
+  }
+
+  50% {
+    transform: rotate(-56deg);
+  }
+}
+
+@keyframes mascot-jump {
+  0% {
+    transform: translateX(-50%) translateY(0) rotate(var(--mascot-tilt)) scale(var(--mascot-scale));
+  }
+
+  45% {
+    transform: translateX(-50%) translateY(-16px) rotate(calc(var(--mascot-tilt) + 10deg)) scale(calc(var(--mascot-scale) + 0.04));
+  }
+
+  100% {
+    transform: translateX(-50%) translateY(0) rotate(var(--mascot-tilt)) scale(var(--mascot-scale));
+  }
+}
+
+@keyframes mascot-leg-left {
+  0%,
+  100% {
+    transform: rotate(16deg);
+  }
+
+  50% {
+    transform: rotate(-10deg);
+  }
+}
+
+@keyframes mascot-leg-right {
+  0%,
+  100% {
+    transform: rotate(-16deg);
+  }
+
+  50% {
+    transform: rotate(10deg);
+  }
+}
+
+@media (max-width: 768px) {
+  .site-mascot {
+    width: 118px;
+    height: 140px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-mascot {
+    transition: none;
+  }
+
+  .mascot-bubble,
+  .mascot-figure,
+  .mascot-arm,
+  .mascot-leg {
+    animation: none !important;
+    transition: none !important;
+  }
+}

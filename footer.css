@@ -1,0 +1,46 @@
+/* Le footer ferme la page avec un bloc clair, aéré et structuré. */
+.site-footer {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: var(--spacing-lg);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+  border-top: 1px solid #E9ECF0;
+}
+
+.footer-brand {
+  color: var(--text-primary);
+  text-decoration: none;
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+}
+
+.footer-link {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.footer-note {
+  color: var(--text-secondary);
+  font-size: var(--font-size-caption);
+}
+
+@media (max-width: 768px) {
+  .site-footer {
+    align-items: flex-start;
+    padding: var(--spacing-lg) var(--spacing-md);
+  }
+}

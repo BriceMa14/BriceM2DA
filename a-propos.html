@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | À propos</title>
+    <link rel="stylesheet" href="variables.css">
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="nav.css">
+    <link rel="stylesheet" href="mascot.css">
+    <link rel="stylesheet" href="hero.css">
+    <link rel="stylesheet" href="projects.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="footer.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a class="site-name" href="accueil.html">Portfolio</a>
+        <a class="nav-action" href="galerie-projets.html">Voir la galerie</a>
+        <button class="menu-button" type="button" aria-label="Ouvrir le menu" aria-expanded="false" data-menu-button>☰</button>
+      </nav>
+      <dialog class="mobile-menu-dialog" data-menu-dialog>
+        <nav class="mobile-menu-panel" aria-label="Navigation mobile">
+          <button class="menu-close" type="button" aria-label="Fermer le menu" data-menu-close>&times;</button>
+          <a class="mobile-link" href="accueil.html">Accueil</a>
+          <a class="mobile-link" href="galerie-projets.html">Galerie / projets</a>
+          <a class="mobile-link" href="a-propos.html">À propos</a>
+          <a class="mobile-action" href="galerie-projets.html">Voir la galerie</a>
+        </nav>
+      </dialog>
+    </header>
+
+    <main>
+      <!-- Hero : présentation rapide de la démarche -->
+      <section class="hero">
+        <h1 class="hero-title">À propos</h1>
+        <p class="hero-text">Une pratique visuelle centrée sur la lecture, la structure et la présence juste, entre expérimentations imprimées, outils numériques sobres et attention constante au regard du public.</p>
+      </section>
+
+      <!-- Présentation : texte plus développé sur la méthode de travail -->
+      <section class="about-section">
+        <h2 class="about-title">Approche</h2>
+        <p class="about-text">Je développe des projets visuels où la forme aide vraiment à comprendre le fond. Mon approche combine recherche, dessin, composition typographique et attention aux usages. J'aime construire des systèmes simples, capables de vivre sur une affiche, un écran ou un livre. Chaque projet cherche une clarté sensible, avec des choix lisibles, précis, mais jamais froids ni décoratifs pour le public.</p>
+      </section>
+
+      <!-- Disciplines : trois entrées qui reprennent les axes du portfolio -->
+      <section class="project-section" aria-labelledby="discipline-title">
+        <h2 class="section-heading" id="discipline-title">Disciplines</h2>
+
+        <article class="project-card">
+          <img class="project-image" src="images/communication-03.svg" alt="Ensemble de panneaux directionnels noirs et orange sur fond crème">
+          <p class="project-caption">Affiche modulaire, palette sourde et hiérarchie nette pour une campagne évolutive.</p>
+          <p class="project-meta">Communication visuelle · 2026</p>
+          <h3 class="project-title">Communication 360</h3>
+          <p class="project-description">Communication 360 rassemble une identité de campagne, une série d'affiches, des formats sociaux et une signalétique légère. Le projet cherche une présence cohérente sur plusieurs supports sans perdre la nuance du message. Chaque composition privilégie la lisibilité, le rythme des blancs et une tension mesurée entre image, texte et silence.</p>
+          <a class="project-link" href="projet-01.html">Ouvrir le projet</a>
+        </article>
+
+        <article class="project-card">
+          <img class="project-image" src="images/typographie-03.svg" alt="Poster typographique avec grande lettre noire, repères gris et rectangle orange">
+          <p class="project-caption">Composition éditoriale aérée, colonnes ouvertes et contrastes précis pour une lecture calme.</p>
+          <p class="project-meta">Typographie · 2025</p>
+          <h3 class="project-title">Typographie éditoriale</h3>
+          <p class="project-description">Typographie éditoriale développe un alphabet de contrastes, des mises en page ouvertes et une hiérarchie calme pour une revue culturelle fictive. Le travail explore la grille, les marges généreuses et la respiration des colonnes. Les choix de corps, d'interlignage, d'alignement et de rythme construisent une lecture fluide, attentive, durable quotidienne.</p>
+          <a class="project-link" href="projet-02.html">Ouvrir le projet</a>
+        </article>
+
+        <article class="project-card">
+          <img class="project-image" src="images/illustration-03.svg" alt="Composition narrative avec blocs colorés, lune orange et silhouette de ville abstraite">
+          <p class="project-caption">Suite illustrée aux formes découpées, couleurs douces et narration urbaine en fragments.</p>
+          <p class="project-meta">Illustration · 2026</p>
+          <h3 class="project-title">Illustration narrative</h3>
+          <p class="project-description">Illustration narrative imagine une série d'images pour un essai sur la mémoire urbaine. Des formes simples, des aplats doux et des silhouettes fragmentées composent un récit silencieux. Chaque visuel fonctionne seul, mais l'ensemble construit une promenade continue où l'observation, la couleur et le cadrage deviennent matière sensible, commune et durable.</p>
+          <a class="project-link" href="projet-03.html">Ouvrir le projet</a>
+        </article>
+      </section>
+
+      <!-- Contact : raccourci clair pour lancer un échange -->
+      <section class="contact-section">
+        <h2 class="contact-title">Contact</h2>
+        <p class="contact-text">Pour une collaboration, un projet éditorial ou une commande illustrée, écrivez-moi pour échanger simplement sur le contexte, les délais et les usages.</p>
+        <ul class="contact-link-list">
+          <li><a class="contact-link" href="mailto:bonjour@portfolio.fr">bonjour@portfolio.fr</a></li>
+          <li><a class="contact-link" href="https://www.instagram.com/">Instagram</a></li>
+          <li><a class="contact-link" href="https://www.behance.net/">Behance</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="accueil.html">Portfolio</a>
+      <ul class="footer-links" aria-label="Réseaux sociaux">
+        <li><a class="footer-link" href="https://www.instagram.com/">Instagram</a></li>
+        <li><a class="footer-link" href="https://www.behance.net/">Behance</a></li>
+        <li><a class="footer-link" href="https://www.linkedin.com/">LinkedIn</a></li>
+      </ul>
+      <p class="footer-note">Copyright 2026 Portfolio. Tous droits réservés.</p>
+    </footer>
+
+    <script src="menu.js"></script>
+    <script src="site.js"></script>
+  </body>
+</html>

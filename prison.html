@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prison | Portfolio</title>
+    <link rel="stylesheet" href="variables.css" />
+    <link rel="stylesheet" href="reset.css" />
+    <link rel="stylesheet" href="prison.css" />
+  </head>
+  <body>
+    <main class="prison-shell">
+      <section class="prison-card">
+        <p class="prison-status">Arrêté pour possession suspecte. Tu es bloqué ici jusqu’à ce que tu résolves l’énigme.</p>
+        <h1 class="prison-title">Évasion</h1>
+        <p class="prison-text">Pour sortir de ta cellule, trouve le bon code.</p>
+
+        <div class="prison-quiz">
+          <p class="prison-question">Quel est le mot de passe ?</p>
+          <p class="prison-clue">« Ce mot de 5 lettres signifie que la réponse est correcte. »</p>
+          <label class="prison-input-label" for="prison-answer">Tape le mot :</label>
+          <input class="prison-input" id="prison-answer" type="text" autocomplete="off" />
+          <button class="prison-button" id="prison-check" type="button">Vérifier</button>
+        </div>
+
+        <p class="prison-feedback" id="prison-feedback" aria-live="polite"></p>
+        <div class="prison-escape" id="prison-escape"></div>
+      </section>
+    </main>
+
+    <script>
+      (function () {
+        const answer = document.getElementById('prison-answer')
+        const check = document.getElementById('prison-check')
+        const feedback = document.getElementById('prison-feedback')
+        const escapeNode = document.getElementById('prison-escape')
+        const secret = 'JUSTE'
+
+        check.addEventListener('click', function () {
+          const guess = answer.value.trim().toUpperCase()
+          if (!guess) {
+            feedback.textContent = 'Tu dois écrire quelque chose pour ouvrir la porte.'
+            return
+          }
+
+          if (guess === secret) {
+            feedback.textContent = 'Bonne réponse. Les verrous se relâchent.'
+            escapeNode.innerHTML = '<a class="prison-escape-link" href="index.html">Revenir à l\'accueil</a>'
+          } else {
+            feedback.textContent = 'Toujours en prison. Essaie encore.'
+          }
+        })
+      })()
+    </script>
+  </body>
+</html>

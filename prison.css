@@ -1,0 +1,118 @@
+:root {
+  color-scheme: light;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at top left, rgba(255, 94, 0, 0.18), transparent 25%),
+    linear-gradient(180deg, #fffdf7 0%, #f2ede2 100%);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  padding: var(--spacing-lg);
+}
+
+.prison-shell {
+  width: min(96vw, 720px);
+}
+
+.prison-card {
+  display: grid;
+  gap: var(--spacing-md);
+  padding: var(--spacing-lg);
+  border: 1px solid rgba(26, 26, 26, 0.12);
+  border-radius: calc(var(--radius-card) * 1.5);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.94), rgba(240, 237, 227, 0.98));
+  box-shadow: 0 24px 54px rgba(26, 26, 26, 0.12);
+}
+
+.prison-status {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--color-accent);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.prison-title {
+  margin: 0;
+  font-size: var(--font-size-h2);
+}
+
+.prison-text,
+.prison-clue,
+.prison-question {
+  margin: 0;
+  color: var(--text-secondary);
+  line-height: var(--line-height-body);
+}
+
+.prison-quiz {
+  display: grid;
+  gap: var(--spacing-sm);
+}
+
+.prison-input-label {
+  display: block;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+
+.prison-input {
+  width: 100%;
+  border: 1px solid var(--bg-card);
+  border-radius: var(--radius-card);
+  padding: var(--spacing-sm) var(--spacing-md);
+  font-size: 1rem;
+  background-color: #fff;
+}
+
+.prison-button {
+  width: fit-content;
+  padding: var(--spacing-sm) var(--spacing-lg);
+  background-color: var(--color-primary);
+  color: var(--bg-page);
+  border: none;
+  border-radius: var(--radius-card);
+  cursor: pointer;
+}
+
+.prison-button:hover {
+  background-color: var(--color-accent);
+}
+
+.prison-feedback {
+  min-height: 1.5rem;
+  margin: 0;
+  color: var(--text-primary);
+}
+
+.prison-escape {
+  margin-top: var(--spacing-md);
+}
+
+.prison-escape-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-sm) var(--spacing-lg);
+  background: var(--color-accent);
+  color: var(--bg-page);
+  text-decoration: none;
+  border-radius: var(--radius-card);
+}
+
+.prison-escape-link:hover {
+  background: var(--color-primary);
+}
+
+@media (max-width: 640px) {
+  body {
+    padding: var(--spacing-md);
+  }
+
+  .prison-card {
+    padding: var(--spacing-md);
+  }
+}

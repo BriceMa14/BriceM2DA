@@ -1,0 +1,31 @@
+:root {
+  --color-primary: #111111;
+  --color-accent: #2F80ED;
+  --bg-page: #FFFFFF;
+  --bg-card: #F7F8FA;
+  --bg-muted: #F2F4F8;
+  --text-primary: #111111;
+  --text-secondary: #6D6D72;
+
+  --font-heading: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-body: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-size-base: 16px;
+
+  --spacing-sm: 8px;
+  --spacing-md: 20px;
+  --spacing-lg: 36px;
+  --spacing-xl: 72px;
+
+  --radius-card: 14px;
+  --transition-base: 0.18s ease;
+  --header-offset: 88px;
+  --z-header: 100;
+  --z-mascot: 90;
+
+  --font-size-h1: 44px;
+  --font-size-h2: 32px;
+  --font-size-h3: 22px;
+  --font-size-caption: 14px;
+  --line-height-body: 1.65;
+  --line-height-heading: 1.15;
+}

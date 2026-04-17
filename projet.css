@@ -1,0 +1,88 @@
+/* La page projet garde une structure verticale simple avant la grille d'images. */
+.project-detail-main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+}
+
+/* L'en-tête projet rassemble les informations brèves sans texte dominant. */
+.project-detail-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+/* Les métadonnées donnent discipline et année avec une présence discrète. */
+.project-detail-meta {
+  color: var(--text-secondary);
+  font-size: var(--font-size-caption);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* Le titre du projet reste visible mais laisse la priorité à la grille d'images. */
+.project-detail-title {
+  font-size: var(--font-size-h1);
+  max-width: 14ch;
+}
+
+/* Le texte descriptif garde une place secondaire dans la page. */
+.project-detail-text {
+  max-width: 720px;
+  color: var(--text-secondary);
+}
+
+/* Le lien retour permet de revenir à la galerie sans hésitation. */
+.detail-back-link {
+  align-self: flex-start;
+  padding: var(--spacing-sm) var(--spacing-md);
+  background-color: var(--color-primary);
+  color: var(--bg-page);
+  text-decoration: none;
+  border-radius: var(--radius-card);
+}
+
+/* Le survol du lien retour utilise la même logique que les autres actions. */
+.detail-back-link:hover {
+  background-color: var(--color-accent);
+}
+
+/* La grille d'images reprend la structure à trois colonnes du site. */
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--spacing-lg);
+}
+
+/* Chaque image détaillée est posée dans une carte facile à déplacer ou dupliquer. */
+.detail-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+  background-color: var(--bg-card);
+  border-radius: var(--radius-card);
+}
+
+/* Les images de détail gardent un format vertical cohérent dans la grille. */
+.detail-image {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: var(--radius-card);
+  background-color: var(--bg-page);
+}
+
+/* La légende reste courte pour accompagner l'image sans la dominer. */
+.detail-caption {
+  color: var(--text-secondary);
+  font-size: var(--font-size-caption);
+  line-height: var(--line-height-body);
+}
+
+/* Sur mobile, la grille projet passe aussi en une seule colonne. */
+@media (max-width: 768px) {
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+}

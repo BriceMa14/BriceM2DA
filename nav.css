@@ -1,0 +1,170 @@
+/* Le header reste visible pendant le défilement et conserve une aura claire. */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: var(--z-header);
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid #E9ECF0;
+}
+
+/* La navigation principale garde une largeur contenue et une structure nette. */
+.site-nav {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: var(--spacing-md) var(--spacing-lg);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+/* Le nom du site reste discret, typographique et aligné à la marque Notion. */
+.site-name {
+  color: var(--text-primary);
+  text-decoration: none;
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+/* Le bouton d'action est léger et rappelle un bouton de commande simple. */
+.nav-action {
+  padding: calc(var(--spacing-sm) + 2px) var(--spacing-md);
+  background: transparent;
+  border: 1px solid #E9ECF0;
+  color: var(--text-primary);
+  text-decoration: none;
+  border-radius: 999px;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.nav-action:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.menu-button {
+  display: none;
+  padding: var(--spacing-sm);
+  border: 1px solid #E9ECF0;
+  background: var(--bg-page);
+  color: var(--text-primary);
+  border-radius: 999px;
+  font-family: var(--font-body);
+  font-size: var(--font-size-h3);
+  cursor: pointer;
+}
+
+.mobile-menu-dialog {
+  position: fixed;
+  inset: 0;
+  margin: 0;
+  padding: 0;
+  border: none;
+  background-color: transparent;
+}
+
+.mobile-menu-dialog[open] {
+  width: 100vw;
+  height: 100vh;
+  max-width: none;
+  max-height: none;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.mobile-menu-dialog::backdrop {
+  background-color: rgba(17, 17, 17, 0.12);
+  backdrop-filter: blur(6px);
+}
+
+.mobile-menu-panel {
+  width: min(100vw, 420px);
+  min-height: 100vh;
+  margin-left: auto;
+  padding: var(--spacing-xl) var(--spacing-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  background-color: var(--bg-page);
+  border-left: 1px solid #E9ECF0;
+  box-shadow: -22px 0 56px rgba(17, 17, 17, 0.08);
+}
+
+.menu-close {
+  align-self: flex-start;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid #E9ECF0;
+  border-radius: 999px;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: var(--font-size-h2);
+  line-height: 1;
+  cursor: pointer;
+}
+
+.mobile-link {
+  color: var(--text-primary);
+  text-decoration: none;
+  font-family: var(--font-heading);
+  font-size: var(--font-size-h3);
+  font-weight: 600;
+}
+
+.mobile-action {
+  align-self: flex-start;
+  padding: var(--spacing-sm) var(--spacing-md);
+  background-color: var(--bg-page);
+  border: 1px solid #E9ECF0;
+  color: var(--text-primary);
+  text-decoration: none;
+  border-radius: 999px;
+  font-family: var(--font-body);
+  font-weight: 600;
+}
+
+.mobile-link:hover,
+.menu-close:hover,
+.site-name:hover,
+.nav-action:hover {
+  color: var(--color-accent);
+}
+
+.menu-close:hover {
+  border-color: var(--color-accent);
+}
+
+.mobile-action:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+@media (max-width: 768px) {
+  .site-nav {
+    padding: var(--spacing-md);
+  }
+
+  .nav-action {
+    display: none;
+  }
+
+  .menu-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .mobile-menu-panel {
+    padding: var(--spacing-xl) var(--spacing-md);
+  }
+}

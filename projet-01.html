@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Communication 360</title>
+    <link rel="stylesheet" href="variables.css">
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="nav.css">
+    <link rel="stylesheet" href="mascot.css">
+    <link rel="stylesheet" href="hero.css">
+    <link rel="stylesheet" href="projects.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="stylesheet" href="projet.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Navigation principale">
+        <a class="site-name" href="accueil.html">Portfolio</a>
+        <a class="nav-action" href="galerie-projets.html">Retour galerie</a>
+        <button class="menu-button" type="button" aria-label="Ouvrir le menu" aria-expanded="false" data-menu-button>☰</button>
+      </nav>
+      <dialog class="mobile-menu-dialog" data-menu-dialog>
+        <nav class="mobile-menu-panel" aria-label="Navigation mobile">
+          <button class="menu-close" type="button" aria-label="Fermer le menu" data-menu-close>&times;</button>
+          <a class="mobile-link" href="accueil.html">Accueil</a>
+          <a class="mobile-link" href="galerie-projets.html">Galerie / projets</a>
+          <a class="mobile-link" href="a-propos.html">À propos</a>
+          <a class="mobile-action" href="galerie-projets.html">Retour galerie</a>
+        </nav>
+      </dialog>
+    </header>
+
+    <main class="project-detail-main">
+      <!-- En-tête : informations courtes pour situer le projet -->
+      <section class="project-detail-header">
+        <p class="project-detail-meta">Communication visuelle · 2026</p>
+        <h1 class="project-detail-title">Communication 360</h1>
+        <p class="project-detail-text">Communication 360 rassemble une identité de campagne, une série d'affiches, des formats sociaux et une signalétique légère. Le projet cherche une présence cohérente sur plusieurs supports sans perdre la nuance du message. Chaque composition privilégie la lisibilité, le rythme des blancs et une tension mesurée entre image, texte et silence.</p>
+        <a class="detail-back-link" href="galerie-projets.html">Retour à la galerie</a>
+      </section>
+
+      <!-- Grille d'images : même gabarit pour toutes les pages projet -->
+      <section class="detail-grid" aria-label="Images du projet Communication 360">
+        <article class="detail-card">
+          <img class="detail-image" src="images/communication-01.svg" alt="Affiche orange et noire structurée par une grande colonne et un titre centré">
+          <p class="detail-caption">Déclinaison affiche avec respiration généreuse et message réparti sur plusieurs rythmes.</p>
+        </article>
+
+        <article class="detail-card">
+          <img class="detail-image" src="images/communication-02.svg" alt="Grille de supports imprimés avec blocs crème, noir et orange répartis en colonnes">
+          <p class="detail-caption">Posts sociaux alignés sur la même grille pour conserver une voix stable.</p>
+        </article>
+
+        <article class="detail-card">
+          <img class="detail-image" src="images/communication-03.svg" alt="Ensemble de panneaux directionnels noirs et orange sur fond crème">
+          <p class="detail-caption">Signalétique légère pensée pour guider sans alourdir l'expérience du lieu.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="accueil.html">Portfolio</a>
+      <ul class="footer-links" aria-label="Réseaux sociaux">
+        <li><a class="footer-link" href="https://www.instagram.com/">Instagram</a></li>
+        <li><a class="footer-link" href="https://www.behance.net/">Behance</a></li>
+        <li><a class="footer-link" href="https://www.linkedin.com/">LinkedIn</a></li>
+      </ul>
+      <p class="footer-note">Copyright 2026 Portfolio. Tous droits réservés.</p>
+    </footer>
+
+    <script src="menu.js"></script>
+    <script src="site.js"></script>
+  </body>
+</html>
